@@ -4,3 +4,6 @@ node_modules/
 *.log
 dist/
 build/
+smachnobox-backend/target/
+.idea/
+*.iml
