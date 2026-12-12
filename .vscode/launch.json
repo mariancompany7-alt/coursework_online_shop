@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SmachnoBoxApplication<ua.smachnobox-smachnobox-backend>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "ua.smachnobox.SmachnoBoxApplication",
+            "projectName": "ua.smachnobox-smachnobox-backend",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
